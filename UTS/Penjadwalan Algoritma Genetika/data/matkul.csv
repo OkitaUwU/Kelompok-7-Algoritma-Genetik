@@ -1,0 +1,21 @@
+kode,nama,dosen,semester,kelas,peserta,sks,singkat
+1DCP092032,Algoritma dan Pemrograman II,"Efrans Christian, S.T., M.T.",II,A,49,3,AP2
+1DCP182032,Struktur Data,"Widiatry, S.T., M.T.",II,A,48,3,SD
+1DCP842030,Rekayasa Perangkat Lunak,"Widiatry, S.T., M.T.",II,A,50,3,RPL
+1DCP552030,Metode Numerik,"Felicia Sylviana, S.T., M.M.",II,A,50,3,MetNum
+1DCP282030,Sistem Operasi,"Drs. Jadiaman Parhusip, M. Kom.",II,A,49,3,SO
+1DCP092032,Algoritma dan Pemrograman II,"Agus Sehatman Saragih, S.T., M.Eng.",II,B,48,3,AP2
+1DCP182032,Struktur Data,"Tomas Leonardo, S.T., M.T.I.",II,B,49,3,SD
+1DCP842030,Rekayasa Perangkat Lunak,"Devi Karolita, S.Kom., M.Kom., Ph.D.",II,B,49,3,RPL
+1DCP552030,Metode Numerik,"Liyando Hermawan Hasibuan, S.T., M.Kom.",II,B,49,3,MetNum
+1DCP062020,Kalkulus II,"Liyando Hermawan Hasibuan, S.T., M.Kom.",II,B,50,2,Kalk2
+1DCP404032,Basis Data II,"Devi Karolita, S.Kom., M.Kom., Ph.D.",IV,A,46,3,BD2
+1DCP174030,Statistika I,"Widiatry, S.T., M.T.",IV,A,44,3,Stat
+1DCP874030,Manajemen Proyek,"Deddy Ronaldo, S.T., M.T.",IV,A,46,3,MP
+1DCP254032,Pemrograman Web dan Mobile,"Efrans Christian, S.T., M.T.",IV,A,46,3,PWM
+1DCP094020,Etika Profesi,"Felicia Sylviana, S.T., M.M.",IV,A,36,2,Etika
+1DCP174030,Statistika I,"Felicia Sylviana, S.T., M.M.",IV,B,42,3,Stat
+1DCP874030,Manajemen Proyek,"Felicia Sylviana, S.T., M.M.",IV,B,41,3,MP
+1DCP254032,Pemrograman Web dan Mobile,"Agus Sehatman Saragih, S.T., M.Eng.",IV,B,41,3,PWM
+1DCP334030,Grafika Komputer,"Agus Sehatman Saragih, S.T., M.Eng.",IV,B,41,3,Grafkom
+1DCP094020,Etika Profesi,"Drs. Jadiaman Parhusip, M. Kom.",IV,B,37,2,Etika

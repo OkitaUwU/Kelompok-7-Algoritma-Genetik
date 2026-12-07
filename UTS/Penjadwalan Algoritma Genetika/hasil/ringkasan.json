@@ -1,0 +1,178 @@
+{
+ "utama": "turnamen+uniform",
+ "seed_terbaik": 4,
+ "H1_H4": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "S1": 1,
+ "S2": 4,
+ "rekap": [
+  {
+   "kombinasi": "roulette+satu_titik",
+   "run_valid": "10/10",
+   "fitness_terbaik": 1.0,
+   "fitness_rata2": 1.0,
+   "gen_valid_rata2": 28.9,
+   "gen_valid_sd": 4.998888765404656,
+   "gen_valid_min": 21.0,
+   "gen_valid_maks": 34.0
+  },
+  {
+   "kombinasi": "roulette+uniform",
+   "run_valid": "10/10",
+   "fitness_terbaik": 1.0,
+   "fitness_rata2": 1.0,
+   "gen_valid_rata2": 24.9,
+   "gen_valid_sd": 2.685351208149711,
+   "gen_valid_min": 20.0,
+   "gen_valid_maks": 28.0
+  },
+  {
+   "kombinasi": "turnamen+satu_titik",
+   "run_valid": "10/10",
+   "fitness_terbaik": 1.0,
+   "fitness_rata2": 1.0,
+   "gen_valid_rata2": 15.4,
+   "gen_valid_sd": 3.5962943891363137,
+   "gen_valid_min": 9.0,
+   "gen_valid_maks": 20.0
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "run_valid": "10/10",
+   "fitness_terbaik": 1.0,
+   "fitness_rata2": 1.0,
+   "gen_valid_rata2": 13.0,
+   "gen_valid_sd": 3.2998316455372216,
+   "gen_valid_min": 9.0,
+   "gen_valid_maks": 18.0
+  }
+ ],
+ "run_utama": [
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 1,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 18,
+   "fitness_rata2_populasi_akhir": 0.5618333333333333,
+   "waktu_detik": 0.329
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 2,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 10,
+   "fitness_rata2_populasi_akhir": 0.46109523809523806,
+   "waktu_detik": 0.341
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 3,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 10,
+   "fitness_rata2_populasi_akhir": 0.5847619047619047,
+   "waktu_detik": 0.246
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 4,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 9,
+   "fitness_rata2_populasi_akhir": 0.5051904761904762,
+   "waktu_detik": 0.239
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 5,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 11,
+   "fitness_rata2_populasi_akhir": 0.5608333333333334,
+   "waktu_detik": 0.247
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 6,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 13,
+   "fitness_rata2_populasi_akhir": 0.5858571428571429,
+   "waktu_detik": 0.26
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 7,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 13,
+   "fitness_rata2_populasi_akhir": 0.6068333333333333,
+   "waktu_detik": 0.263
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 8,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 12,
+   "fitness_rata2_populasi_akhir": 0.5144166666666666,
+   "waktu_detik": 0.306
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 9,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 18,
+   "fitness_rata2_populasi_akhir": 0.47430952380952385,
+   "waktu_detik": 0.273
+  },
+  {
+   "kombinasi": "turnamen+uniform",
+   "seleksi": "turnamen",
+   "crossover": "uniform",
+   "seed": 10,
+   "fitness_terbaik": 1.0,
+   "pelanggaran_keras": 0,
+   "generasi_valid_pertama": 16,
+   "fitness_rata2_populasi_akhir": 0.5931785714285714,
+   "waktu_detik": 0.322
+  }
+ ],
+ "gen_valid_utama": [
+  18,
+  10,
+  10,
+  9,
+  11,
+  13,
+  13,
+  12,
+  18,
+  16
+ ]
+}
