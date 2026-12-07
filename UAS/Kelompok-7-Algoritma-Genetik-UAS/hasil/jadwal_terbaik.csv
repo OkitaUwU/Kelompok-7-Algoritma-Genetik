@@ -1,0 +1,61 @@
+﻿No,Kode,MataKuliah,Singkatan,Kelas,Semester,Dosen,SKS,Peserta,Hari,Mulai,Selesai,Ruang,Slot
+29,1DCP946030,Analisis dan Desain Perangkat Lunak,ADPL,A,V,"Ressa Priskila, S.T., M.T.",3,40,Senin,07.00,09.30,FT4,0
+59,1DCP436030,Machine Learning,ML,A,VI,"Novera Kristianti, S.T., M.T.",3,43,Senin,07.00,09.30,FT7,0
+22,1DCP571032,Basis Data I,BD1,A,III,"Devi Karolita, S.Kom., M.Kom., Ph.D.",3,47,Senin,07.50,10.20,GKTA-LT5,1
+48,1DCP842030,Rekayasa Perangkat Lunak,RPL,B,II,"Devi Karolita, S.Kom., M.Kom., Ph.D.",3,49,Senin,10.20,12.50,FT6,4
+34,1DCP925032,Pengolahan Citra Digital,PCD,B,V,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",3,44,Senin,10.20,12.50,FT7,4
+42,1DCP707030,Deep Learning,DL,-,VII,"Novera Kristianti, S.T., M.T.",3,35,Senin,11.10,13.40,FT8,5
+45,1DCP182032,Struktur Data,SD,A,II,"Widiatry, S.T., M.T.",3,48,Senin,11.10,13.40,GKTA-LT4,5
+8,1DCP081032,Algoritma dan Pemrograman I,AP1,B,I,"Abertun Sagit Sahay, S.T., M.Eng.",3,46,Senin,11.10,13.40,GKTA-LT5,5
+50,1DCP552030,Metode Numerik,MetNum,B,II,"Liyando Hermawan Hasibuan, S.T., M.Kom.",3,49,Senin,12.50,15.20,FT4,7
+36,1DCP855030,Jaringan Syaraf Tiruan,JST,B,V,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",3,41,Senin,12.50,15.20,FT7,7
+39,1DCP727030,Requirement Engineering,RE,-,VII,"Ressa Priskila, S.T., M.T.",3,102,Senin,13.40,16.10,AULA FT,8
+49,1DCP552030,Metode Numerik,MetNum,A,II,"Felicia Sylviana, S.T., M.M.",3,50,Senin,13.40,16.10,FT6,8
+10,1DCP531030,Pengantar Teknik Informatika,PTI,B,I,"Drs. Jadiaman Parhusip, M. Kom.",3,46,Senin,13.40,16.10,GKTA-LT4,8
+47,1DCP842030,Rekayasa Perangkat Lunak,RPL,A,II,"Widiatry, S.T., M.T.",3,50,Selasa,07.00,09.30,FT4,12
+27,1DCP206020,Metodologi Penelitian,MetPen,A,V,"Felicia Sylviana, S.T., M.M.",3,42,Selasa,07.00,09.30,FT5,12
+57,1DCP404032,Basis Data II,BD2,A,IV,"Devi Karolita, S.Kom., M.Kom., Ph.D.",3,46,Selasa,08.40,11.10,GKTA-LT4,14
+51,1DCP282030,Sistem Operasi,SO,A,II,"Drs. Jadiaman Parhusip, M. Kom.",3,49,Selasa,09.30,12.00,AUDIT,15
+37,1DCP685032,Data Mining,DM,A,V,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",3,43,Selasa,09.30,12.00,FT4,15
+56,1DCP174030,Statistika I,Stat,B,IV,"Felicia Sylviana, S.T., M.M.",3,42,Selasa,10.20,12.50,FT5,16
+4,1DCP541030,Logika Diskrit,LogDis,B,I,"Efrans Christian, S.T., M.T.",3,48,Selasa,10.20,12.50,GKTA-LT5,16
+55,1DCP174030,Statistika I,Stat,A,IV,"Widiatry, S.T., M.T.",3,44,Selasa,11.10,13.40,FT6,17
+5,1DCP561030,Arsitektur dan Organisasi Komputer,AOK,A,I,"Drs. Jadiaman Parhusip, M. Kom.",3,46,Selasa,12.00,14.30,AUDIT,18
+58,1DCP404032,Basis Data II,BD2,B,IV,"Novera Kristianti, S.T., M.T.",3,41,Selasa,12.50,15.20,GKTA-LT4,19
+40,1DCP737030,Administrasi Basis Data,ADB,-,VII,"Devi Karolita, S.Kom., M.Kom., Ph.D.",3,104,Selasa,14.30,17.00,AULA FT,21
+23,1DCP571032,Basis Data I,BD1,B,III,"Efrans Christian, S.T., M.T.",3,46,Selasa,14.30,17.00,FT4,21
+11,1DCP111032,Sistem Digital,SisDig,A,I,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",3,47,Selasa,14.30,17.00,FT6,21
+12,1DCP111032,Sistem Digital,SisDig,B,I,"Septian Geges, S.Kom., M.Kom.",3,46,Rabu,07.00,09.30,GKTA-LT5,24
+24,1DCP313032,Jaringan Komputer,JarKom,A,III,"Agus Sehatman Saragih, S.T., M.Eng.",3,47,Rabu,08.40,11.10,FT4,26
+15,1DCP213032,Pemrograman Berorientasi Objek,PBO,B,III,"Efrans Christian, S.T., M.T.",3,46,Rabu,09.30,12.00,FT5,27
+6,1DCP561030,Arsitektur dan Organisasi Komputer,AOK,B,I,"Rony Teguh, S.Kom., M.T., Ph.D.",3,45,Rabu,09.30,12.00,FT7,27
+20,1DCP623030,Kecerdasan Buatan,KB,A,III,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",3,47,Rabu,11.10,13.40,GKTA-LT4,29
+46,1DCP182032,Struktur Data,SD,B,II,"Tomas Leonardo, S.T., M.T.I.",3,49,Rabu,12.00,14.30,FT4,30
+7,1DCP081032,Algoritma dan Pemrograman I,AP1,A,I,"Widiatry, S.T., M.T.",3,46,Rabu,12.00,14.30,FT5,30
+21,1DCP623030,Kecerdasan Buatan,KB,B,III,"Rony Teguh, S.Kom., M.T., Ph.D.",3,47,Rabu,12.00,14.30,FT6,30
+38,1DCP685032,Data Mining,DM,B,V,"Efrans Christian, S.T., M.T.",3,43,Rabu,12.00,14.30,GKTA-LT5,30
+3,1DCP541030,Logika Diskrit,LogDis,A,I,"Widiatry, S.T., M.T.",3,48,Rabu,14.30,17.00,AUDIT,33
+60,1DCP436030,Machine Learning,ML,B,VI,"Nova Noor Kamala Sari, S.T., M.Kom.",3,44,Rabu,14.30,17.00,FT4,33
+44,1DCP092032,Algoritma dan Pemrograman II,AP2,B,II,"Agus Sehatman Saragih, S.T., M.Eng.",3,48,Rabu,14.30,17.00,FT5,33
+32,1DCP905030,Keamanan Data dan Informasi,KDI,B,V,"Septian Geges, S.Kom., M.Kom.",3,6,Rabu,14.30,17.00,FT7,33
+35,1DCP855030,Jaringan Syaraf Tiruan,JST,A,V,"Septian Geges, S.Kom., M.Kom.",3,42,Kamis,07.00,09.30,FT6,36
+43,1DCP092032,Algoritma dan Pemrograman II,AP2,A,II,"Efrans Christian, S.T., M.T.",3,49,Kamis,07.00,09.30,GKTA-LT4,36
+1,1DCP171030,Aljabar Linear Matriks,AlMat,A,I,"Felicia Sylviana, S.T., M.M.",3,47,Kamis,07.50,10.20,FT5,37
+17,1DCP223030,Interaksi Manusia dan Komputer,IMK,B,III,"Licantik, S.Kom., M.Kom.",3,47,Kamis,08.40,11.10,GKTA-LT5,38
+9,1DCP531030,Pengantar Teknik Informatika,PTI,A,I,"Felicia Sylviana, S.T., M.M.",3,47,Kamis,10.20,12.50,FT6,40
+14,1DCP213032,Pemrograman Berorientasi Objek,PBO,A,III,"Widiatry, S.T., M.T.",3,47,Kamis,10.20,12.50,GKTA-LT4,40
+25,1DCP313032,Jaringan Komputer,JarKom,B,III,"Septian Geges, S.Kom., M.Kom.",3,47,Kamis,11.10,13.40,FT4,41
+52,1DCP282030,Sistem Operasi,SO,B,II,"Licantik, S.Kom., M.Kom.",3,48,Kamis,11.10,13.40,FT5,41
+16,1DCP223030,Interaksi Manusia dan Komputer,IMK,A,III,"Devi Karolita, S.Kom., M.Kom., Ph.D.",3,47,Kamis,12.50,15.20,FT6,43
+54,1DCP062020,Kalkulus II,Kalk2,B,II,"Liyando Hermawan Hasibuan, S.T., M.Kom.",2,50,Kamis,13.40,15.20,GKTA-LT4,44
+41,1DCP987030,Visualisasi Data,VisDat,-,VII,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",3,99,Jumat,07.00,09.30,AULA FT,48
+31,1DCP905030,Keamanan Data dan Informasi,KDI,A,V,"Agus Sehatman Saragih, S.T., M.Eng.",3,6,Jumat,07.00,09.30,FT4,48
+30,1DCP946030,Analisis dan Desain Perangkat Lunak,ADPL,B,V,"Deddy Ronaldo, S.T., M.T.",3,39,Jumat,07.00,09.30,FT5,48
+26,1DCP523020,Bahasa Inggris,BIng,A+B,III,"Muhammad Rezeki, S.Pd.I., M.Pd",2,91,Jumat,07.50,09.30,AUDIT,49
+53,1DCP062020,Kalkulus II,Kalk2,A,II,"Abertun Sagit Sahay, S.T., M.Eng.",2,50,Jumat,07.50,09.30,GKTA-LT5,49
+28,1DCP206020,Metodologi Penelitian,MetPen,B,V,"Devi Karolita, S.Kom., M.Kom., Ph.D.",3,42,Jumat,09.30,12.00,FT5,51
+33,1DCP925032,Pengolahan Citra Digital,PCD,A,V,"Deddy Ronaldo, S.T., M.T.",3,44,Jumat,09.30,12.00,FT6,51
+19,1DCP913030,Kompleksitas Algoritma,KompAlg,B,III,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",3,47,Jumat,09.30,12.00,GKTA-LT4,51
+18,1DCP913030,Kompleksitas Algoritma,KompAlg,A,III,"Agus Sehatman Saragih, S.T., M.Eng.",3,48,Jumat,09.30,12.00,GKTA-LT5,51
+2,1DCP171030,Aljabar Linear Matriks,AlMat,B,I,"Enny Dwi Oktaviani, S.Kom., M.Kom.",3,46,Jumat,12.50,15.20,FT6,55
+13,1DCP051020,Kalkulus I,Kalk1,A+B,I,"Abertun Sagit Sahay, S.T., M.Eng.",2,95,Jumat,15.20,17.00,AULA FT,58

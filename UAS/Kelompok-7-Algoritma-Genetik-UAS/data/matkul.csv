@@ -1,0 +1,61 @@
+id,kode,nama,singkatan,dosen,semester,kelas,sks,peserta,kelompok,sumber
+0,1DCP171030,Aljabar Linear Matriks,AlMat,"Felicia Sylviana, S.T., M.M.",I,A,3,47,I-A,Ganjil 2026/2027
+1,1DCP171030,Aljabar Linear Matriks,AlMat,"Enny Dwi Oktaviani, S.Kom., M.Kom.",I,B,3,46,I-B,Ganjil 2026/2027
+2,1DCP541030,Logika Diskrit,LogDis,"Widiatry, S.T., M.T.",I,A,3,48,I-A,Ganjil 2026/2027
+3,1DCP541030,Logika Diskrit,LogDis,"Efrans Christian, S.T., M.T.",I,B,3,48,I-B,Ganjil 2026/2027
+4,1DCP561030,Arsitektur dan Organisasi Komputer,AOK,"Drs. Jadiaman Parhusip, M. Kom.",I,A,3,46,I-A,Ganjil 2026/2027
+5,1DCP561030,Arsitektur dan Organisasi Komputer,AOK,"Rony Teguh, S.Kom., M.T., Ph.D.",I,B,3,45,I-B,Ganjil 2026/2027
+6,1DCP081032,Algoritma dan Pemrograman I,AP1,"Widiatry, S.T., M.T.",I,A,3,46,I-A,Ganjil 2026/2027
+7,1DCP081032,Algoritma dan Pemrograman I,AP1,"Abertun Sagit Sahay, S.T., M.Eng.",I,B,3,46,I-B,Ganjil 2026/2027
+8,1DCP531030,Pengantar Teknik Informatika,PTI,"Felicia Sylviana, S.T., M.M.",I,A,3,47,I-A,Ganjil 2026/2027
+9,1DCP531030,Pengantar Teknik Informatika,PTI,"Drs. Jadiaman Parhusip, M. Kom.",I,B,3,46,I-B,Ganjil 2026/2027
+10,1DCP111032,Sistem Digital,SisDig,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",I,A,3,47,I-A,Ganjil 2026/2027
+11,1DCP111032,Sistem Digital,SisDig,"Septian Geges, S.Kom., M.Kom.",I,B,3,46,I-B,Ganjil 2026/2027
+12,1DCP051020,Kalkulus I,Kalk1,"Abertun Sagit Sahay, S.T., M.Eng.",I,A+B,2,95,I-A|I-B,Ganjil 2026/2027
+13,1DCP213032,Pemrograman Berorientasi Objek,PBO,"Widiatry, S.T., M.T.",III,A,3,47,III-A,Ganjil 2026/2027
+14,1DCP213032,Pemrograman Berorientasi Objek,PBO,"Efrans Christian, S.T., M.T.",III,B,3,46,III-B,Ganjil 2026/2027
+15,1DCP223030,Interaksi Manusia dan Komputer,IMK,"Devi Karolita, S.Kom., M.Kom., Ph.D.",III,A,3,47,III-A,Ganjil 2026/2027
+16,1DCP223030,Interaksi Manusia dan Komputer,IMK,"Licantik, S.Kom., M.Kom.",III,B,3,47,III-B,Ganjil 2026/2027
+17,1DCP913030,Kompleksitas Algoritma,KompAlg,"Agus Sehatman Saragih, S.T., M.Eng.",III,A,3,48,III-A,Ganjil 2026/2027
+18,1DCP913030,Kompleksitas Algoritma,KompAlg,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",III,B,3,47,III-B,Ganjil 2026/2027
+19,1DCP623030,Kecerdasan Buatan,KB,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",III,A,3,47,III-A,Ganjil 2026/2027
+20,1DCP623030,Kecerdasan Buatan,KB,"Rony Teguh, S.Kom., M.T., Ph.D.",III,B,3,47,III-B,Ganjil 2026/2027
+21,1DCP571032,Basis Data I,BD1,"Devi Karolita, S.Kom., M.Kom., Ph.D.",III,A,3,47,III-A,Ganjil 2026/2027
+22,1DCP571032,Basis Data I,BD1,"Efrans Christian, S.T., M.T.",III,B,3,46,III-B,Ganjil 2026/2027
+23,1DCP313032,Jaringan Komputer,JarKom,"Agus Sehatman Saragih, S.T., M.Eng.",III,A,3,47,III-A,Ganjil 2026/2027
+24,1DCP313032,Jaringan Komputer,JarKom,"Septian Geges, S.Kom., M.Kom.",III,B,3,47,III-B,Ganjil 2026/2027
+25,1DCP523020,Bahasa Inggris,BIng,"Muhammad Rezeki, S.Pd.I., M.Pd",III,A+B,2,91,III-A|III-B,Ganjil 2026/2027
+26,1DCP206020,Metodologi Penelitian,MetPen,"Felicia Sylviana, S.T., M.M.",V,A,3,42,V-A,Ganjil 2026/2027
+27,1DCP206020,Metodologi Penelitian,MetPen,"Devi Karolita, S.Kom., M.Kom., Ph.D.",V,B,3,42,V-B,Ganjil 2026/2027
+28,1DCP946030,Analisis dan Desain Perangkat Lunak,ADPL,"Ressa Priskila, S.T., M.T.",V,A,3,40,V-A,Ganjil 2026/2027
+29,1DCP946030,Analisis dan Desain Perangkat Lunak,ADPL,"Deddy Ronaldo, S.T., M.T.",V,B,3,39,V-B,Ganjil 2026/2027
+30,1DCP905030,Keamanan Data dan Informasi,KDI,"Agus Sehatman Saragih, S.T., M.Eng.",V,A,3,6,V-A,Ganjil 2026/2027
+31,1DCP905030,Keamanan Data dan Informasi,KDI,"Septian Geges, S.Kom., M.Kom.",V,B,3,6,V-B,Ganjil 2026/2027
+32,1DCP925032,Pengolahan Citra Digital,PCD,"Deddy Ronaldo, S.T., M.T.",V,A,3,44,V-A,Ganjil 2026/2027
+33,1DCP925032,Pengolahan Citra Digital,PCD,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",V,B,3,44,V-B,Ganjil 2026/2027
+34,1DCP855030,Jaringan Syaraf Tiruan,JST,"Septian Geges, S.Kom., M.Kom.",V,A,3,42,V-A,Ganjil 2026/2027
+35,1DCP855030,Jaringan Syaraf Tiruan,JST,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",V,B,3,41,V-B,Ganjil 2026/2027
+36,1DCP685032,Data Mining,DM,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",V,A,3,43,V-A,Ganjil 2026/2027
+37,1DCP685032,Data Mining,DM,"Efrans Christian, S.T., M.T.",V,B,3,43,V-B,Ganjil 2026/2027
+38,1DCP727030,Requirement Engineering,RE,"Ressa Priskila, S.T., M.T.",VII,-,3,102,VII,Ganjil 2026/2027
+39,1DCP737030,Administrasi Basis Data,ADB,"Devi Karolita, S.Kom., M.Kom., Ph.D.",VII,-,3,104,VII,Ganjil 2026/2027
+40,1DCP987030,Visualisasi Data,VisDat,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",VII,-,3,99,VII,Ganjil 2026/2027
+41,1DCP707030,Deep Learning,DL,"Novera Kristianti, S.T., M.T.",VII,-,3,35,VII,Ganjil 2026/2027
+42,1DCP092032,Algoritma dan Pemrograman II,AP2,"Efrans Christian, S.T., M.T.",II,A,3,49,II-A,Genap 2025/2026
+43,1DCP092032,Algoritma dan Pemrograman II,AP2,"Agus Sehatman Saragih, S.T., M.Eng.",II,B,3,48,II-B,Genap 2025/2026
+44,1DCP182032,Struktur Data,SD,"Widiatry, S.T., M.T.",II,A,3,48,II-A,Genap 2025/2026
+45,1DCP182032,Struktur Data,SD,"Tomas Leonardo, S.T., M.T.I.",II,B,3,49,II-B,Genap 2025/2026
+46,1DCP842030,Rekayasa Perangkat Lunak,RPL,"Widiatry, S.T., M.T.",II,A,3,50,II-A,Genap 2025/2026
+47,1DCP842030,Rekayasa Perangkat Lunak,RPL,"Devi Karolita, S.Kom., M.Kom., Ph.D.",II,B,3,49,II-B,Genap 2025/2026
+48,1DCP552030,Metode Numerik,MetNum,"Felicia Sylviana, S.T., M.M.",II,A,3,50,II-A,Genap 2025/2026
+49,1DCP552030,Metode Numerik,MetNum,"Liyando Hermawan Hasibuan, S.T., M.Kom.",II,B,3,49,II-B,Genap 2025/2026
+50,1DCP282030,Sistem Operasi,SO,"Drs. Jadiaman Parhusip, M. Kom.",II,A,3,49,II-A,Genap 2025/2026
+51,1DCP282030,Sistem Operasi,SO,"Licantik, S.Kom., M.Kom.",II,B,3,48,II-B,Genap 2025/2026
+52,1DCP062020,Kalkulus II,Kalk2,"Abertun Sagit Sahay, S.T., M.Eng.",II,A,2,50,II-A,Genap 2025/2026
+53,1DCP062020,Kalkulus II,Kalk2,"Liyando Hermawan Hasibuan, S.T., M.Kom.",II,B,2,50,II-B,Genap 2025/2026
+54,1DCP174030,Statistika I,Stat,"Widiatry, S.T., M.T.",IV,A,3,44,IV-A,Genap 2025/2026
+55,1DCP174030,Statistika I,Stat,"Felicia Sylviana, S.T., M.M.",IV,B,3,42,IV-B,Genap 2025/2026
+56,1DCP404032,Basis Data II,BD2,"Devi Karolita, S.Kom., M.Kom., Ph.D.",IV,A,3,46,IV-A,Genap 2025/2026
+57,1DCP404032,Basis Data II,BD2,"Novera Kristianti, S.T., M.T.",IV,B,3,41,IV-B,Genap 2025/2026
+58,1DCP436030,Machine Learning,ML,"Novera Kristianti, S.T., M.T.",VI,A,3,43,VI-A,Genap 2025/2026
+59,1DCP436030,Machine Learning,ML,"Nova Noor Kamala Sari, S.T., M.Kom.",VI,B,3,44,VI-B,Genap 2025/2026
